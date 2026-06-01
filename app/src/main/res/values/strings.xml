@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">Test Application</string>
+
+    <!-- ── Screen titles ─────────────────────────────────────────────── -->
+    <string name="title_home">Home</string>
+    <string name="title_login">Sign In</string>
+    <string name="title_features">Mobile Features</string>
+    <string name="title_registration">Create Account</string>
+    <string name="title_profile">My Profile</string>
+    <string name="title_update_profile">Update Profile</string>
+    <string name="title_change_password">Change Password</string>
+
+    <!-- ── Home / Login screen ───────────────────────────────────────── -->
+    <string name="home_tagline">Manage your personal information</string>
+    <string name="subtitle_login">Sign in to access your profile</string>
+    <string name="label_or">OR</string>
+
+    <!-- ── Sections ──────────────────────────────────────────────────── -->
+    <string name="section_create_account">Create your account</string>
+    <string name="section_update_profile">Fill in your details</string>
+    <string name="section_change_password">Update your password</string>
+    <string name="section_profile_info">Profile Information</string>
+    <string name="section_personal">Personal Information</string>
+    <string name="section_details">Additional Details</string>
+    <string name="section_preferences">Preferences</string>
+
+    <!-- ── Hints ─────────────────────────────────────────────────────── -->
+    <string name="hint_full_name">Full Name *</string>
+    <string name="hint_email">Email Address *</string>
+    <string name="hint_password">Password *</string>
+    <string name="hint_confirm_password">Confirm Password *</string>
+    <string name="hint_gender">Gender *</string>
+    <string name="hint_dob">Date of Birth *</string>
+    <string name="hint_address">Address *</string>
+    <string name="hint_country">Country *</string>
+    <string name="hint_mobile">Mobile Number *</string>
+    <string name="hint_current_password">Current Password *</string>
+    <string name="hint_new_password">New Password *</string>
+    <string name="hint_confirm_new_password">Confirm New Password *</string>
+
+    <!-- ── Labels ────────────────────────────────────────────────────── -->
+    <string name="label_marital_status">Marital Status *</string>
+    <string name="label_terms">I accept the Terms &amp; Conditions *</string>
+    <string name="error_terms_required">You must accept the Terms &amp; Conditions to continue</string>
+
+    <!-- ── Marital Status options ─────────────────────────────────────── -->
+    <string name="marital_single">Single</string>
+    <string name="marital_married">Married</string>
+    <string name="marital_divorced">Divorced</string>
+    <string name="marital_widowed">Widowed</string>
+
+    <!-- ── Features screen ──────────────────────────────────────────── -->
+    <string name="btn_explore_features">Explore Features</string>
+    <string name="section_gestures">Gesture Controls</string>
+    <string name="btn_long_press">Tap &amp; Hold Me</string>
+    <string name="swipe_hint">Swipe the card below from left to right:</string>
+    <string name="btn_swipe">&#8592; Swipe Right &#8594;</string>
+    <string name="section_contacts">Contacts</string>
+    <string name="btn_contacts_permission">Request Contacts Permission</string>
+    <string name="hint_search_contacts">Search contacts…</string>
+    <string name="section_camera">Camera &amp; Gallery</string>
+    <string name="btn_camera">Request Camera &amp; Take Photo</string>
+    <string name="btn_gallery">Pick from Gallery</string>
+    <string name="section_notifications">Push Notifications</string>
+    <string name="btn_notification_permission">Request Notification Permission</string>
+    <string name="btn_send_notification">Send Push Notification</string>
+
+    <!-- ── Buttons ───────────────────────────────────────────────────── -->
+    <string name="btn_login">Login</string>
+    <string name="btn_home_register">Create Account</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_back_to_login">Already have an account? Login</string>
+    <string name="btn_update_profile">Update Profile</string>
+    <string name="btn_change_password">Change Password</string>
+    <string name="btn_update_password">Update Password</string>
+    <string name="btn_save_profile">Save Profile</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_logout">Logout</string>
+    <!-- kept for possible use -->
+    <string name="btn_view_profile">View Profile</string>
+    <string name="btn_back_to_home">Back to Home</string>
+    <string name="btn_submit">Submit</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_edit">Edit Profile</string>
+
+    <!-- ── Validation errors ─────────────────────────────────────────── -->
+    <string name="error_full_name_required">Full name is required</string>
+    <string name="error_email_required">Email address is required</string>
+    <string name="error_email_invalid">Please enter a valid email address</string>
+    <string name="error_email_already_registered">This email is already registered</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_password_length">Password must be at least 8 characters</string>
+    <string name="error_confirm_password_required">Please confirm your password</string>
+    <string name="error_passwords_mismatch">Passwords do not match</string>
+    <string name="error_no_account">No account found. Please register first.</string>
+    <string name="error_invalid_credentials">Invalid email or password</string>
+    <string name="error_gender_required">Please select a gender</string>
+    <string name="error_dob_required">Date of birth is required</string>
+    <string name="error_marital_required">Please select your marital status</string>
+    <string name="error_address_required">Address is required</string>
+    <string name="error_country_required">Please select a country</string>
+    <string name="error_mobile_required">Mobile number is required</string>
+    <string name="error_mobile_invalid">Please enter a valid mobile number (min 7 digits)</string>
+    <string name="error_current_password_required">Current password is required</string>
+    <string name="error_current_password_wrong">Current password is incorrect</string>
+    <string name="error_password_same_as_current">New password must be different from current password</string>
+
+    <!-- ── Toasts / misc ─────────────────────────────────────────────── -->
+    <string name="loading_text">Processing…</string>
+    <string name="loading_saving">Saving…</string>
+    <string name="loading_updating">Updating…</string>
+    <string name="toast_register_success">Account created! Please login.</string>
+    <string name="toast_profile_updated">Profile updated successfully!</string>
+    <string name="toast_password_updated">Password updated successfully!</string>
+    <string name="toast_no_data">No profile data found. Please log in first.</string>
+
+    <!-- ── Profile labels ────────────────────────────────────────────── -->
+    <string name="profile_label_name">Name</string>
+    <string name="profile_label_email">Email</string>
+    <string name="profile_label_gender">Gender</string>
+    <string name="profile_label_dob">Date of Birth</string>
+    <string name="profile_label_marital">Marital Status</string>
+    <string name="profile_label_address">Address</string>
+    <string name="profile_label_country">Country</string>
+    <string name="profile_label_mobile">Mobile</string>
+    <string name="profile_value_na">N/A</string>
+    <string name="profile_value_enabled">Enabled</string>
+    <string name="profile_value_disabled">Disabled</string>
+    <!-- kept for legacy / future use -->
+    <string name="profile_label_phone">Phone</string>
+    <string name="profile_label_spouse">Spouse Name</string>
+    <string name="profile_label_notifications">Notifications</string>
+</resources>

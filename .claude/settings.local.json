@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew assembleDebug *)",
+      "Bash(adb shell *)",
+      "Bash(adb exec-out *)",
+      "Bash(adb logcat *)",
+      "Bash(./gradlew installDebug)",
+      "Bash(aapt dump *)",
+      "Bash(adb emu *)",
+      "Bash(adb install *)"
+    ]
+  }
+}

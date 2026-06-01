@@ -1,0 +1,43 @@
+# ── Built outputs ─────────────────────────────────────────────────────────────
+/build
+app/build
+**/build/
+
+# ── Android Studio / IntelliJ IDEA ────────────────────────────────────────────
+*.iml
+.idea/
+!.idea/codeStyles/
+!.idea/inspectionProfiles/
+.DS_Store
+captures/
+
+# ── Gradle ────────────────────────────────────────────────────────────────────
+.gradle/
+local.properties
+
+# ── Signing & secrets ─────────────────────────────────────────────────────────
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+secrets.properties
+
+# ── Native build ──────────────────────────────────────────────────────────────
+.externalNativeBuild/
+.cxx/
+
+# ── Compiled / packaged artifacts ─────────────────────────────────────────────
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ── Test reports & coverage ───────────────────────────────────────────────────
+**/test-results/
+**/reports/
+**/coverage/
+
+# ── Misc OS files ─────────────────────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
