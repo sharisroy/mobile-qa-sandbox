@@ -2,6 +2,8 @@
 
 A hands-on Android app built for learning and practicing mobile UI test automation. Covers real-world scenarios including tap & hold with progress feedback, swipe gestures, runtime permissions, photo capture, gallery picker, push notifications, and contact search — all in one place.
 
+[![Download APK](https://img.shields.io/github/v/release/sharisroy/mobile-qa-sandbox?label=Download%20APK&logo=android&color=4CAF50)](https://github.com/sharisroy/mobile-qa-sandbox/releases/latest)
+
 ---
 
 ## Table of Contents
@@ -10,6 +12,7 @@ A hands-on Android app built for learning and practicing mobile UI test automati
 - [How to Use This App](#how-to-use-this-app)
 - [Screens & Features](#screens--features)
 - [Getting Started](#getting-started)
+- [Download Latest APK](#download-latest-apk)
 - [Install the APK](#install-the-apk)
 - [Build Your Own APK](#build-your-own-apk)
 - [Project Structure](#project-structure)
@@ -112,7 +115,7 @@ Purpose-built screen for automation practice:
 ### Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/mobile-qa-sandbox.git
+git clone https://github.com/sharisroy/mobile-qa-sandbox.git
 cd mobile-qa-sandbox
 ```
 
@@ -132,24 +135,40 @@ cd mobile-qa-sandbox
 
 ---
 
+## Download Latest APK
+
+> **Quickest way to get the app running on your device — no build tools needed.**
+
+[**Download latest APK →**](https://github.com/sharisroy/mobile-qa-sandbox/releases/latest)
+
+Or go to the [Releases page](https://github.com/sharisroy/mobile-qa-sandbox/releases) to browse all versions and download a specific release.
+
+---
+
 ## Install the APK
 
 If you just want to install the app without building from source:
 
-### APK location (after building)
+### Option 1 — Download from GitHub Releases (recommended)
+1. Open the [latest release](https://github.com/sharisroy/mobile-qa-sandbox/releases/latest) on your Android device browser
+2. Tap the `app-debug.apk` file to download it
+3. Once downloaded, tap the notification to install
+4. If prompted, go to **Settings → Install unknown apps** and allow your browser or file manager
+5. Tap **Install**
+
+### Option 2 — Install via ADB
+```bash
+adb install app-debug.apk
+```
+
+### Option 3 — Build from source
 ```
 app/build/outputs/apk/debug/app-debug.apk
 ```
+See [Build Your Own APK](#build-your-own-apk) below.
 
-### Install via ADB
-```bash
-adb install app/build/outputs/apk/debug/app-debug.apk
-```
-
-### Install manually on device
-1. Copy `app-debug.apk` to your Android device
-2. On the device go to **Settings → Install unknown apps** and allow your file manager
-3. Open the APK file and tap **Install**
+> **Note:** When uploading a new release to GitHub, attach the APK file from  
+> `app/build/outputs/apk/debug/app-debug.apk` to the release assets.
 
 ---
 
